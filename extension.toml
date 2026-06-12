@@ -8,5 +8,5 @@ repository = "https://github.com/ashxudev/zed-csl"
 
 [grammars.csl]
 repository = "https://github.com/ashxudev/zed-csl"
-rev = "0000000000000000000000000000000000000000"
+rev = "e88571407c14b1aae699704323be2f9e8e76f92c"
 path = "tree-sitter-csl"
