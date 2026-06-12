@@ -1,0 +1,36 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "csl",
+      "camelcase": "Csl",
+      "title": "CSL",
+      "scope": "source.csl",
+      "file-types": ["csl"],
+      "injection-regex": "^csl$",
+      "class-name": "TreeSitterCsl"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "MIT",
+    "description": "Minimal Tree-sitter grammar for Cerebras Software Language syntax highlighting",
+    "authors": [
+      {
+        "name": "Local"
+      }
+    ],
+    "links": {
+      "repository": "https://sdk.cerebras.ai/"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "node": false,
+    "python": false,
+    "rust": false,
+    "swift": false,
+    "zig": false
+  }
+}

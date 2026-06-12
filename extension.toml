@@ -1,0 +1,12 @@
+id = "csl"
+name = "CSL"
+version = "0.0.1"
+schema_version = 1
+authors = ["ashxudev"]
+description = "Cerebras Software Language syntax highlighting for Zed"
+repository = "https://github.com/ashxudev/zed-csl"
+
+[grammars.csl]
+repository = "https://github.com/ashxudev/zed-csl"
+rev = "0000000000000000000000000000000000000000"
+path = "tree-sitter-csl"

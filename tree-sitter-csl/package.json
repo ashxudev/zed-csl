@@ -1,0 +1,27 @@
+{
+  "name": "tree-sitter-csl",
+  "version": "0.0.1",
+  "description": "Minimal Tree-sitter grammar for Cerebras Software Language syntax highlighting",
+  "license": "MIT",
+  "main": "bindings/node",
+  "keywords": [
+    "tree-sitter",
+    "csl",
+    "cerebras"
+  ],
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "parse": "tree-sitter parse"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.csl",
+      "file-types": [
+        "csl"
+      ]
+    }
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.8"
+  }
+}
